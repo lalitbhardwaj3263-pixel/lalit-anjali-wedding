@@ -1,2 +1,2 @@
-# lalit-anjali-wedding
+# Lalit-Anjali
 Wedding invitation 
