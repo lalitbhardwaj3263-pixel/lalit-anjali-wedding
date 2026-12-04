@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3B0611" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>Lalit &amp; Anjali — Wedding Invitation</title>
+
+  <!-- WhatsApp & Social Link Preview Metadata -->
+  <meta property="og:site_name" content="Lalit &amp; Anjali Wedding Invitation" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lalit ❤️ Anjali — Wedding Invitation (28 Jan 2027)" />
+  <meta property="og:description" content="|| Shree Ganeshay Namah || Smt. Santosh Kumari &amp; Sh. Rakesh Kumar cordially invite you to the wedding celebrations of Lalit &amp; Anjali on Thursday, 28 January 2027 at Vill. Takoli, Una (H.P.)." />
+  <meta property="og:image" content="https://placehold.co/1200x630/4E0715/F3C669.png?text=Lalit+%26+Anjali%0AWedding+Invitation%0AThursday%2C+28+January+2027" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Noto+Serif+Devanagari:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royalMaroon: '#4E0715',
+            deepBurgundy: '#2A030B',
+            ivoryCream: '#FFF9F0',
+            warmGold: '#F3C669',
+            antiqueGold: '#D49E3D',
+            sunsetRose: '#F4978E',
+            marigold: '#F59E0B',
+          },
+          fontFamily: {
+            cinzel: ['"Cinzel Decorative"', 'serif'],
+            cormorant: ['"Cormorant Garamond"', 'serif'],
+            playfair: ['"Playfair Display"', 'serif'],
+            poppins: ['"Poppins"', 'sans-serif'],
+            devanagari: ['"Noto Serif Devanagari"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(
+        180deg,
+        #3a2c54 0%,
+        #8c4a6b 22%,
+        #d97b6c 45%,
+        #f6b87e 66%,
+        #f9d89c 82%,
+        #2b331f 100%
+      );
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    /* Animated Sunset Orb */
+    @keyframes sunPulse {
+      0%, 100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.9;
+      }
+      50% {
+        transform: translate(-50%, -50%) scale(1.08);
+        opacity: 1;
+      }
+    }
+    .sunset-orb {
+      animation: sunPulse 7s ease-in-out infinite;
+    }
+
+    /* Gentle Sway for Marigold Garlands */
+    @keyframes gentleSway {
+      0%, 100% {
+        transform: rotate(-1.5deg) translateX(0px);
+      }
+      50% {
+        transform: rotate(1.5deg) translateX(4px);
+      }
+    }
+    .sway-slow {
+      transform-origin: top center;
+      animation: gentleSway 5.5s ease-in-out infinite;
+    }
+    .sway-alt {
+      transform-origin: top center;
+      animation: gentleSway 6.5s ease-in-out infinite reverse;
+    }
+
+    /* Royal Maroon & Antique Gold Glassmorphism Card */
+    .royal-glass-card {
+      background: linear-gradient(
+        165deg,
+        rgba(56, 7, 18, 0.76) 0%,
+        rgba(78, 10, 24, 0.72) 45%,
+        rgba(42, 4, 12, 0.82) 100%
+      );
+      backdrop-filter: blur(11px);
+      -webkit-backdrop-filter: blur(11px);
+      box-shadow:
+        0 28px 70px rgba(18, 2, 6, 0.72),
+        0 0 0 1.5px rgba(243, 198, 105, 0.65),
+        inset 0 0 36px rgba(243, 198, 105, 0.14);
+    }
+
+    /* Inner Gold Ornamental Frame */
+    .gold-inner-frame {
+      border: 1.5px solid rgba(243, 198, 105, 0.6);
+      position: relative;
+    }
+    .gold-inner-frame::after {
+      content: "";
+      position: absolute;
+      inset: 5px;
+      border: 1px solid rgba(243, 198, 105, 0.28);
+      border-radius: 0.75rem;
+      pointer-events: none;
+    }
+
+    /* Shimmering Gold Text */
+    @keyframes goldShine {
+      to {
+        background-position: 200% center;
+      }
+    }
+
+    .regal-couple-name {
+      font-family: 'Cormorant Garamond', 'Playfair Display', serif;
+      font-weight: 700;
+      font-style: italic;
+      letter-spacing: 0.04em;
+      line-height: 1.12;
+      background: linear-gradient(135deg, #F6D37A 0%, #FFF6D6 38%, #D99B38 72%, #FFE8A3 100%);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 3px 10px rgba(243, 198, 105, 0.28));
+      animation: goldShine 6s linear infinite;
+    }
+
+    /* Card Entrance Reveal */
+    @keyframes cardEntrance {
+      from {
+        opacity: 0;
+        transform: translateY(22px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+    .reveal-card {
+      animation: cardEntrance 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Royal Wax Seal Pulse */
+    @keyframes sealPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(243, 198, 105, 0.65), 0 12px 30px rgba(0, 0, 0, 0.6);
+        transform: scale(1);
+      }
+      50% {
+        box-shadow: 0 0 0 14px rgba(243, 198, 105, 0), 0 16px 36px rgba(0, 0, 0, 0.7);
+        transform: scale(1.04);
+      }
+    }
+    .wax-seal-btn {
+      animation: sealPulse 2.4s infinite;
+    }
+
+    /* Smooth Envelope Curtain Exit */
+    #envelope-overlay {
+      transition: opacity 0.8s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    #envelope-overlay.opened {
+      opacity: 0;
+      transform: scale(1.06);
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body class="relative min-h-screen flex flex-col items-center justify-start pt-5 pb-24 px-3 sm:px-6 text-ivoryCream font-playfair antialiased selection:bg-warmGold selection:text-deepBurgundy">
+
+  <!-- ROYAL ENVELOPE OPENING SCREEN -->
+  <div
+    id="envelope-overlay"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 text-center bg-gradient-to-b from-[#2c040d]/85 via-[#4e0715]/78 to-[#230309]/88 backdrop-blur-sm"
+  >
+    <div class="max-w-md w-full rounded-3xl border-2 border-warmGold/75 bg-deepBurgundy/80 p-7 sm:p-9 shadow-[0_30px_90px_rgba(0,0,0,0.85)] relative overflow-hidden">
+      <div class="absolute inset-2.5 border border-warmGold/30 rounded-2xl pointer-events-none"></div>
+
+      <p class="font-cinzel text-xs tracking-[0.28em] uppercase text-warmGold font-bold mb-2.5">
+        || Shree Ganeshay Namah ||
+      </p>
+
+      <p class="font-poppins text-[11px] uppercase tracking-[0.24em] text-ivoryCream/75 mb-3">
+        Wedding Invitation
+      </p>
+
+      <!-- Sacred Royal Gold Emblem on Envelope -->
+      <div class="mx-auto my-3 w-20 h-20 rounded-full border border-warmGold/60 bg-royalMaroon/70 flex items-center justify-center shadow-[0_8px_24px_rgba(243,198,105,0.25)]">
+        <span class="font-devanagari text-4xl text-warmGold leading-none">ॐ</span>
+      </div>
+
+      <h1 class="regal-couple-name text-5xl sm:text-6xl py-1.5">
+        Lalit &amp; Anjali
+      </h1>
+
+      <p class="font-cinzel text-sm sm:text-base font-bold text-warmGold mt-2 tracking-wider">
+        Thursday, 28 January 2027
+      </p>
+      <p class="font-poppins text-xs text-ivoryCream/80 mt-1 mb-6">
+        Vill. Takoli, Teh. Bangana, Distt. Una (H.P.)
+      </p>
+
+      <button
+        type="button"
+        id="open-invite-btn"
+        class="wax-seal-btn mx-auto inline-flex flex-col items-center justify-center w-32 h-32 rounded-full bg-gradient-to-br from-[#ffe39e] via-warmGold to-[#b87d1e] text-deepBurgundy border-4 border-ivoryCream/85 cursor-pointer transition-transform active:scale-95"
+      >
+        <span class="text-2xl mb-0.5">💌</span>
+        <span class="font-cinzel text-xs font-black uppercase tracking-wider leading-tight">
+          Open<br />Invitation
+        </span>
+      </button>
+
+      <p class="font-poppins text-[11px] text-warmGold/90 mt-5 tracking-wide">
+        Tap to open the invitation ✨
+      </p>
+    </div>
+  </div>
+
+  <!-- FIXED ANIMATED SUNSET GARDEN BACKDROP -->
+  <div class="fixed inset-0 z-0 pointer-events-none overflow-hidden" aria-hidden="true">
+    <div class="sunset-orb absolute top-[34%] left-1/2 w-[340px] h-[340px] sm:w-[520px] sm:h-[520px] rounded-full bg-gradient-radial from-[#fff6d6] via-[#ffd180]/60 to-transparent blur-xl"></div>
+
+    <!-- Built-in Ghibli-Style Sunset Garden & Couple Illustration -->
+    <svg class="absolute inset-0 w-full h-full object-cover" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="sunGlow" cx="50%" cy="46%" r="48%">
+          <stop offset="0%" stop-color="#FFFBE8" stop-opacity="0.98" />
+          <stop offset="30%" stop-color="#FCD385" stop-opacity="0.65" />
+          <stop offset="68%" stop-color="#E58B73" stop-opacity="0.25" />
+          <stop offset="100%" stop-color="#4A2545" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="archGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#EAD0B3" stop-opacity="0.82" />
+          <stop offset="100%" stop-color="#7A5A48" stop-opacity="0.92" />
+        </linearGradient>
+        <linearGradient id="foliageDark" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#486332" stop-opacity="0.9" />
+          <stop offset="100%" stop-color="#1E2915" stop-opacity="0.98" />
+        </linearGradient>
+        <linearGradient id="lehengaGold" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#F3DFC1" />
+          <stop offset="55%" stop-color="#DEC098" />
+          <stop offset="100%" stop-color="#B99362" />
+        </linearGradient>
+        <linearGradient id="denimBlue" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#52749C" />
+          <stop offset="100%" stop-color="#324B6B" />
+        </linearGradient>
+      </defs>
+
+      <!-- Warm Golden Sunset Aura -->
+      <circle cx="720" cy="415" r="460" fill="url(#sunGlow)" />
+      <circle cx="720" cy="435" r="56" fill="#FFFDF2" opacity="0.95" />
+
+      <!-- Dreamy Pastel Sunset Clouds -->
+      <g opacity="0.52">
+        <ellipse cx="260" cy="185" rx="220" ry="48" fill="#FFD6CC" />
+        <ellipse cx="340" cy="170" rx="150" ry="38" fill="#FFE8D6" />
+        <ellipse cx="1160" cy="205" rx="240" ry="52" fill="#FFD6CC" />
+        <ellipse cx="1080" cy="185" rx="160" ry="40" fill="#FFE8D6" />
+      </g>
+
+      <!-- Left Cherry Blossom Canopy & Wooden Pergola -->
+      <g opacity="0.9">
+        <circle cx="110" cy="180" r="155" fill="#F7B7C5" />
+        <circle cx="220" cy="240" r="130" fill="#FAD2DC" />
+        <circle cx="60" cy="310" r="140" fill="#F29CB2" />
+        <circle cx="290" cy="165" r="100" fill="#FCE1E8" />
+        <!-- Pergola Beams -->
+        <path d="M0 315 L310 345 L310 362 L0 335 Z" fill="#5C3D2E" />
+        <rect x="42" y="325" width="14" height="440" fill="#4A3024" />
+        <rect x="215" y="340" width="12" height="420" fill="#4A3024" />
+      </g>
+
+      <!-- Right Garden Greenery & Double Stone Archway -->
+      <g opacity="0.9">
+        <circle cx="1330" cy="220" r="170" fill="#5A7243" />
+        <circle cx="1210" cy="295" r="135" fill="#738C56" />
+        <circle cx="1390" cy="360" r="150" fill="#3F542E" />
+        <path d="M1135 860 V445 C1135 365 1238 365 1238 445 V860 H1210 V455 C1210 410 1164 410 1164 455 V860 Z" fill="url(#archGrad)" />
+        <path d="M1238 860 V475 C1238 400 1338 400 1338 475 V860 H1310 V485 C1310 442 1265 442 1265 485 V860 Z" fill="url(#archGrad)" />
+      </g>
+
+      <!-- Warm Golden Bokeh Lights -->
+      <g opacity="0.55">
+        <circle cx="360" cy="510" r="14" fill="#FFE699" />
+        <circle cx="410" cy="555" r="20" fill="#FFD166" />
+        <circle cx="1050" cy="520" r="18" fill="#FFE699" />
+        <circle cx="1010" cy="575" r="24" fill="#FFD166" />
+        <circle cx="1110" cy="480" r="12" fill="#FFF3C4" />
+      </g>
+
+      <!-- Hanging Marigold Garlands -->
+      <g class="sway-slow">
+        <path d="M65 325 Q88 465 72 610" stroke="#F59E0B" stroke-width="15" stroke-linecap="round" stroke-dasharray="4 14" />
+        <path d="M122 332 Q145 480 130 630" stroke="#FB923C" stroke-width="15" stroke-linecap="round" stroke-dasharray="4 14" />
+        <path d="M178 338 Q198 465 186 595" stroke="#FBBF24" stroke-width="13" stroke-linecap="round" stroke-dasharray="4 13" />
+        <path d="M245 344 Q262 455 252 565" stroke="#F59E0B" stroke-width="12" stroke-linecap="round" stroke-dasharray="4 13" />
+      </g>
+      <g class="sway-alt">
+        <path d="M1185 385 Q1205 520 1190 660" stroke="#F59E0B" stroke-width="15" stroke-linecap="round" stroke-dasharray="4 14" />
+        <path d="M1285 415 Q1305 560 1290 710" stroke="#FB923C" stroke-width="15" stroke-linecap="round" stroke-dasharray="4 14" />
+        <path d="M1355 340 Q1375 510 1360 680" stroke="#FBBF24" stroke-width="14" stroke-linecap="round" stroke-dasharray="4 14" />
+      </g>
+
+      <!-- ROMANTIC GHIBLI COUPLE HOLDING HANDS IN CENTER -->
+      <g id="ghibli-couple" transform="translate(720, 565)">
+        <!-- Soft Sunset Halo Behind Couple -->
+        <ellipse cx="0" cy="-65" rx="165" ry="185" fill="#FFF4CC" opacity="0.24" />
+
+        <!-- GROOM (Left) -->
+        <g transform="translate(-72, 0)">
+          <!-- Blue Trousers -->
+          <path d="M-36 32 L34 32 L42 295 L4 295 L-2 135 L-8 295 L-44 295 Z" fill="url(#denimBlue)" stroke="#23344D" stroke-width="2.5" />
+          <!-- Belt -->
+          <rect x="-35" y="24" width="68" height="10" rx="3" fill="#5C3A21" />
+          <rect x="-4" y="23" width="12" height="12" rx="2" fill="#E5B85C" />
+          <!-- White Rolled-Sleeve Shirt -->
+          <path d="M-46 -112 C-48 -132, -26 -144, 0 -144 C26 -144, 44 -130, 46 -110 L54 -35 L36 25 L-36 25 L-52 -35 Z" fill="#FAF7F2" stroke="#4A423B" stroke-width="2.5" />
+          <!-- Shirt Collar & Placket -->
+          <path d="M-12 -142 L2 -122 L16 -142" stroke="#4A423B" stroke-width="2.2" fill="none" />
+          <line x1="2" y1="-122" x2="2" y2="24" stroke="#C8BFB5" stroke-width="2" />
+          <!-- Left Arm (Hand in Pocket) -->
+          <path d="M-48 -110 C-68 -75, -72 -35, -52 12 L-34 8 C-46 -28, -44 -60, -34 -85" fill="#FAF7F2" stroke="#4A423B" stroke-width="2.5" />
+          <!-- Right Arm Reaching to Hold Bride's Hand -->
+          <path d="M44 -105 C62 -65, 68 -20, 74 26 L56 30 C48 -12, 42 -50, 32 -80" fill="#FAF7F2" stroke="#4A423B" stroke-width="2.5" />
+          <!-- Neck & Head -->
+          <rect x="-12" y="-164" width="24" height="24" rx="8" fill="#E6B28A" />
+          <ellipse cx="4" cy="-194" rx="29" ry="34" fill="#EBC09D" stroke="#4A3528" stroke-width="2.2" />
+          <!-- Hair & Beard -->
+          <path d="M-26 -198 C-30 -230, 12 -242, 32 -220 C38 -212, 34 -198, 28 -196 C22 -212, -10 -214, -20 -192 Z" fill="#2A1F1D" />
+          <path d="M-18 -184 C-16 -164, 14 -158, 28 -172 C32 -178, 30 -186, 26 -188 C20 -174, -4 -172, -14 -186 Z" fill="#2A1F1D" opacity="0.88" />
+          <!-- Glasses -->
+          <rect x="6" y="-202" width="15" height="10" rx="2.5" stroke="#1F1918" stroke-width="2.2" fill="#FFFDF9" fill-opacity="0.25" />
+          <rect x="23" y="-202" width="11" height="10" rx="2.5" stroke="#1F1918" stroke-width="2.2" fill="#FFFDF9" fill-opacity="0.25" />
+          <line x1="-14" y1="-198" x2="6" y2="-198" stroke="#1F1918" stroke-width="2" />
+        </g>
+
+        <!-- BRIDE (Right) -->
+        <g transform="translate(74, 8)">
+          <!-- Flowing Embroidered Lehenga Skirt -->
+          <path d="M-40 16 L38 16 L84 288 L-76 288 Z" fill="url(#lehengaGold)" stroke="#5E4934" stroke-width="2.4" />
+          <!-- Skirt Pleats & Gold Hem Embroidery -->
+          <path d="M-18 16 L-36 288 M4 16 L4 288 M22 16 L46 288" stroke="#A68254" stroke-width="1.6" opacity="0.55" />
+          <path d="M-72 266 Q0 256 80 266" stroke="#C89B4B" stroke-width="4" stroke-dasharray="5 6" />
+          <!-- Embroidered Peplum Kurti Top -->
+          <path d="M-36 -96 C-36 -114, -18 -124, 0 -124 C18 -124, 36 -114, 36 -96 L44 -20 L54 22 Q0 34 -52 22 L-42 -20 Z" fill="#EFE0C6" stroke="#5E4934" stroke-width="2.3" />
+          <path d="M-34 -55 Q0 -45 34 -55 M-42 -15 Q0 -4 42 -15" stroke="#B88C46" stroke-width="2" stroke-dasharray="3 4" />
+          <!-- Left Arm Reaching to Hold Groom's Hand -->
+          <path d="M-34 -94 C-52 -58, -62 -18, -72 20 L-56 25 C-46 -10, -36 -44, -24 -72" fill="#EBC09D" stroke="#5E4934" stroke-width="2.2" />
+          <!-- Right Arm & Bangles -->
+          <path d="M34 -94 C54 -56, 62 -15, 56 30 L42 28 C44 -10, 38 -44, 26 -72" fill="#EBC09D" stroke="#5E4934" stroke-width="2.2" />
+          <path d="M43 10 L58 12 M42 16 L57 18" stroke="#C99A45" stroke-width="2.5" />
+          <!-- Neck & Head -->
+          <rect x="-10" y="-144" width="20" height="22" rx="7" fill="#E6B28A" />
+          <ellipse cx="-2" cy="-172" rx="25" ry="30" fill="#F0C8A8" stroke="#4A3528" stroke-width="2.1" />
+          <!-- Long Flowing Dark Hair -->
+          <path d="M-28 -174 C-32 -208, 24 -212, 28 -172 C34 -132, 42 -96, 36 -66 C26 -74, 24 -116, 18 -154 C8 -176, -14 -176, -22 -150 C-26 -118, -28 -84, -36 -70 C-42 -102, -34 -140, -28 -174 Z" fill="#2B1D19" />
+          <!-- Gentle Smile Looking at Groom -->
+          <path d="M-12 -162 Q-7 -158 -2 -162" stroke="#8C3B3B" stroke-width="2" stroke-linecap="round" fill="none" />
+        </g>
+
+        <!-- Clasped Hands Center -->
+        <circle cx="1" cy="30" r="11" fill="#EBC09D" stroke="#4A3528" stroke-width="2" />
+      </g>
+
+      <!-- Foreground Marigold & Rose Garden Beds -->
+      <path d="M0 785 Q360 735 720 780 T1440 760 V900 H0 Z" fill="url(#foliageDark)" />
+      <g opacity="0.92">
+        <circle cx="85" cy="810" r="38" fill="#F59E0B" />
+        <circle cx="145" cy="830" r="44" fill="#FB923C" />
+        <circle cx="215" cy="845" r="34" fill="#FBBF24" />
+        <circle cx="285" cy="855" r="30" fill="#F9A8D4" />
+        <circle cx="1165" cy="852" r="32" fill="#F9A8D4" />
+        <circle cx="1235" cy="840" r="38" fill="#FBBF24" />
+        <circle cx="1310" cy="825" r="46" fill="#F59E0B" />
+        <circle cx="1380" cy="805" r="40" fill="#FB923C" />
+      </g>
+
+      <!-- Ornate Gold Outer Frame Border -->
+      <rect x="14" y="14" width="1412" height="872" rx="18" stroke="#E5B85C" stroke-width="3.5" stroke-opacity="0.78" />
+      <rect x="24" y="24" width="1392" height="852" rx="12" stroke="#FFF0C2" stroke-width="1.2" stroke-opacity="0.5" />
+    </svg>
+
+    <!-- Automatic Local Image Overlay (loads image_48fa9c.jpg at 100% fidelity when placed beside index.html) -->
+    <img
+      src="image_48fa9c.jpg"
+      alt=""
+      onerror="this.style.display='none'"
+      class="absolute inset-0 w-full h-full object-cover object-center"
+    />
+
+    <canvas id="garden-canvas" class="absolute inset-0 w-full h-full"></canvas>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div
+    id="toast-banner"
+    class="fixed top-4 left-1/2 -translate-x-1/2 z-[70] hidden items-center gap-2 bg-deepBurgundy text-ivoryCream border border-warmGold px-5 py-2.5 rounded-full shadow-2xl font-poppins text-xs sm:text-sm font-medium"
+  >
+    <span class="text-warmGold">✨</span>
+    <span id="toast-text">Done!</span>
+  </div>
+
+  <!-- MAIN ROYAL MAROON & ANTIQUE GOLD GLASSMORPHISM CARD -->
+  <main id="section-home" class="relative z-10 w-full max-w-2xl royal-glass-card rounded-3xl p-2.5 sm:p-4 reveal-card my-2">
+    <div class="gold-inner-frame rounded-2xl px-4 py-7 sm:px-10 sm:py-10 text-center overflow-hidden">
+
+      <!-- Ornamental Gold Corner Filigree -->
+      <svg class="w-12 h-12 sm:w-16 sm:h-16 text-warmGold absolute top-2.5 left-2.5 opacity-85 pointer-events-none" viewBox="0 0 64 64" fill="none">
+        <path d="M4 4H46C26 4 18 14 18 30C18 18 12 14 4 14V4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M4 4V46C4 26 14 18 30 18C18 18 14 12 14 4H4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M6 6H50M6 6V50M6 24C16 24 24 16 24 6M12 12L28 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="28" cy="28" r="2.5" fill="currentColor" />
+      </svg>
+
+      <svg class="w-12 h-12 sm:w-16 sm:h-16 text-warmGold absolute top-2.5 right-2.5 opacity-85 pointer-events-none scale-x-[-1]" viewBox="0 0 64 64" fill="none">
+        <path d="M4 4H46C26 4 18 14 18 30C18 18 12 14 4 14V4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M4 4V46C4 26 14 18 30 18C18 18 14 12 14 4H4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M6 6H50M6 6V50M6 24C16 24 24 16 24 6M12 12L28 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="28" cy="28" r="2.5" fill="currentColor" />
+      </svg>
+
+      <svg class="w-12 h-12 sm:w-16 sm:h-16 text-warmGold absolute bottom-2.5 left-2.5 opacity-85 pointer-events-none scale-y-[-1]" viewBox="0 0 64 64" fill="none">
+        <path d="M4 4H46C26 4 18 14 18 30C18 18 12 14 4 14V4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M4 4V46C4 26 14 18 30 18C18 18 14 12 14 4H4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M6 6H50M6 6V50M6 24C16 24 24 16 24 6M12 12L28 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="28" cy="28" r="2.5" fill="currentColor" />
+      </svg>
+
+      <svg class="w-12 h-12 sm:w-16 sm:h-16 text-warmGold absolute bottom-2.5 right-2.5 opacity-85 pointer-events-none scale-[-1]" viewBox="0 0 64 64" fill="none">
+        <path d="M4 4H46C26 4 18 14 18 30C18 18 12 14 4 14V4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M4 4V46C4 26 14 18 30 18C18 18 14 12 14 4H4Z" fill="currentColor" fill-opacity="0.22" />
+        <path d="M6 6H50M6 6V50M6 24C16 24 24 16 24 6M12 12L28 28" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        <circle cx="28" cy="28" r="2.5" fill="currentColor" />
+      </svg>
+
+      <!-- SACRED INVOCATION HEADER -->
+      <header class="relative z-10 flex flex-col items-center">
+        <p class="font-cinzel text-xs sm:text-sm tracking-[0.24em] uppercase font-bold text-warmGold mb-3 drop-shadow">
+          || Shree Ganeshay Namah ||
+        </p>
+
+        <!-- Intricate Gold Lord Ganesha Emblem SVG -->
+        <div class="w-28 h-28 sm:w-32 sm:h-32 mb-3 flex items-center justify-center drop-shadow-[0_6px_16px_rgba(243,198,105,0.35)]">
+          <svg viewBox="0 0 200 200" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lord Ganesha Gold Emblem">
+            <defs>
+              <linearGradient id="royalGoldFill" x1="25" y1="15" x2="175" y2="185" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#FFF0C2" />
+                <stop offset="45%" stop-color="#F3C669" />
+                <stop offset="100%" stop-color="#C88A24" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="96" r="78" stroke="url(#royalGoldFill)" stroke-width="1.5" stroke-dasharray="3 4" />
+            <circle cx="100" cy="96" r="70" stroke="url(#royalGoldFill)" stroke-width="0.9" stroke-opacity="0.45" />
+            <path d="M100 15 L113 34 L126 47 L74 47 L87 34 Z" fill="url(#royalGoldFill)" />
+            <path d="M70 57 C78 44, 122 44, 130 57 Z" fill="url(#royalGoldFill)" />
+            <circle cx="100" cy="39" r="3.5" fill="#4E0715" />
+            <circle cx="100" cy="24" r="2.2" fill="#4E0715" />
+            <path d="M95 62 C95 69, 105 69, 105 62" stroke="url(#royalGoldFill)" stroke-width="2.4" stroke-linecap="round" />
+            <circle cx="100" cy="61" r="2.2" fill="#FFF0C2" />
+            <path d="M74 68 C84 62, 92 65, 97 70" stroke="url(#royalGoldFill)" stroke-width="3" stroke-linecap="round" />
+            <path d="M126 68 C116 62, 108 65, 103 70" stroke="url(#royalGoldFill)" stroke-width="3" stroke-linecap="round" />
+            <path d="M78 76 C83 73, 89 74, 92 77 C88 79, 83 79, 78 76 Z" fill="url(#royalGoldFill)" />
+            <path d="M122 76 C117 73, 111 74, 108 77 C112 79, 117 79, 122 76 Z" fill="url(#royalGoldFill)" />
+            <path d="M70 64 C46 58, 34 78, 44 102 C50 116, 64 114, 72 102" stroke="url(#royalGoldFill)" stroke-width="3.6" stroke-linecap="round" fill="url(#royalGoldFill)" fill-opacity="0.12" />
+            <path d="M130 64 C154 58, 166 78, 156 102 C150 116, 136 114, 128 102" stroke="url(#royalGoldFill)" stroke-width="3.6" stroke-linecap="round" fill="url(#royalGoldFill)" fill-opacity="0.12" />
+            <path d="M92 78 C91 102, 88 124, 104 134 C118 142, 132 132, 126 118 C122 110, 112 112, 114 120" stroke="url(#royalGoldFill)" stroke-width="8.5" stroke-linecap="round" fill="none" />
+            <path d="M97 82 C96 100, 95 118, 106 126" stroke="#4E0715" stroke-width="1.6" stroke-linecap="round" opacity="0.75" />
+            <path d="M84 94 C76 100, 72 106, 70 112" stroke="#FFF0C2" stroke-width="3.2" stroke-linecap="round" />
+            <path d="M114 94 C120 98, 122 101, 124 104" stroke="#FFF0C2" stroke-width="3.2" stroke-linecap="round" />
+            <path d="M100 152 C92 162, 82 166, 72 162 C82 172, 94 174, 100 174 C106 174, 118 172, 128 162 C118 166, 108 162, 100 152 Z" fill="url(#royalGoldFill)" />
+            <path d="M100 146 C95 156, 95 166, 100 174 C105 166, 105 156, 100 146 Z" fill="#FFF0C2" />
+            <path d="M62 168 Q100 182 138 168" stroke="url(#royalGoldFill)" stroke-width="1.8" stroke-linecap="round" />
+          </svg>
+        </div>
+
+        <!-- Sanskrit Shloka Box -->
+        <div class="max-w-md mx-auto px-4 py-3 rounded-2xl bg-deepBurgundy/65 border border-warmGold/40 shadow-inner">
+          <div class="font-devanagari text-ivoryCream font-semibold text-base sm:text-lg leading-relaxed">
+            <span class="block text-xl sm:text-2xl text-warmGold mb-0.5">ॐ</span>
+            श्री वक्रतुण्ड महाकाय सूर्य कोटी समप्रभा।<br />
+            निर्विघ्नं कुरु मे देव सर्व-कार्येशु सर्वदा ॥
+          </div>
+        </div>
+      </header>
+
+      <!-- Ornamental Divider -->
+      <div class="my-6 flex items-center justify-center gap-3">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-warmGold/80 to-warmGold"></span>
+        <span class="text-warmGold text-base">❖</span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-warmGold/80 to-warmGold"></span>
+      </div>
+
+      <!-- HOST INVITATION -->
+      <section class="space-y-2.5 px-1 sm:px-4">
+        <p class="text-lg sm:text-xl font-bold text-warmGold tracking-wide">
+          Smt. Santosh Kumari &amp; Sh. Rakesh Kumar
+        </p>
+        <p class="text-base sm:text-lg italic text-ivoryCream/95 leading-relaxed max-w-lg mx-auto">
+          solicit your blessings &amp; request the honour of your presence to grace the auspicious occasion of the wedding celebrations of their beloved son
+        </p>
+      </section>
+
+      <!-- GROOM & BRIDE SPOTLIGHT -->
+      <section class="my-7 py-6 px-3 sm:px-6 rounded-2xl bg-deepBurgundy/60 border border-warmGold/45 shadow-lg relative">
+        <!-- Groom -->
+        <div class="space-y-1.5">
+          <span class="inline-block font-poppins text-[11px] uppercase tracking-[0.28em] text-warmGold/90 font-semibold">
+            The Groom
+          </span>
+          <h1 class="regal-couple-name text-5xl sm:text-6xl py-1 px-2">
+            Lalit
+          </h1>
+          <p class="text-base sm:text-lg font-semibold text-ivoryCream">
+            S/o Smt. Santosh Kumari &amp; Sh. Rakesh Kumar
+          </p>
+          <p class="font-poppins text-xs sm:text-sm text-ivoryCream/85 max-w-md mx-auto leading-relaxed">
+            Vill. Takoli, P.O. Sohari, Teh. Bangana,<br class="hidden sm:inline" /> Distt. Una (Himachal Pradesh)
+          </p>
+        </div>
+
+        <!-- Auspicious Connector -->
+        <div class="my-5 flex items-center justify-center gap-4">
+          <span class="h-[1px] w-14 sm:w-20 bg-warmGold/60"></span>
+          <div class="w-12 h-12 rounded-full border-2 border-warmGold bg-royalMaroon text-warmGold flex items-center justify-center shadow-md">
+            <span class="font-cormorant italic font-bold text-xl leading-none">With</span>
+          </div>
+          <span class="h-[1px] w-14 sm:w-20 bg-warmGold/60"></span>
+        </div>
+
+        <!-- Bride -->
+        <div class="space-y-1.5">
+          <span class="inline-block font-poppins text-[11px] uppercase tracking-[0.28em] text-warmGold/90 font-semibold">
+            The Bride
+          </span>
+          <h2 class="regal-couple-name text-5xl sm:text-6xl py-1 px-2">
+            Anjali
+          </h2>
+          <p class="text-base sm:text-lg font-semibold text-ivoryCream">
+            D/o Smt. Kamlesh Kumari &amp; Sh. Kamal Dev
+          </p>
+          <p class="font-poppins text-xs sm:text-sm text-ivoryCream/85 max-w-md mx-auto leading-relaxed">
+            Vill. Rachhol, P.O. Chhaproh, Teh. Bangana,<br class="hidden sm:inline" /> Distt. Una (Himachal Pradesh)
+          </p>
+        </div>
+      </section>
+
+      <!-- WEDDING DATE & LIVE COUNTDOWN -->
+      <section class="my-6 space-y-4">
+        <p class="font-cinzel text-xs sm:text-sm uppercase tracking-[0.24em] font-bold text-warmGold">
+          Auspicious Wedding Date
+        </p>
+
+        <div class="inline-block px-6 py-3 rounded-2xl bg-gradient-to-r from-warmGold via-[#ffe39e] to-warmGold text-deepBurgundy shadow-xl">
+          <p class="font-cinzel text-base sm:text-xl font-black tracking-wider">
+            Thursday, 28 January 2027
+          </p>
+        </div>
+
+        <div id="countdown-container" class="pt-2">
+          <p class="font-poppins text-[11px] uppercase tracking-[0.22em] text-ivoryCream/80 font-medium mb-3">
+            Counting Down To The Wedding Celebrations
+          </p>
+          <div class="grid grid-cols-4 gap-2 sm:gap-3.5 max-w-md mx-auto">
+            <div class="bg-deepBurgundy/75 border border-warmGold/55 rounded-xl py-2.5 px-1 shadow-md">
+              <span id="cd-days" class="block font-cinzel text-xl sm:text-2xl font-bold text-warmGold">--</span>
+              <span class="font-poppins text-[10px] sm:text-xs uppercase tracking-wider text-ivoryCream/85">Days</span>
+            </div>
+            <div class="bg-deepBurgundy/75 border border-warmGold/55 rounded-xl py-2.5 px-1 shadow-md">
+              <span id="cd-hours" class="block font-cinzel text-xl sm:text-2xl font-bold text-warmGold">--</span>
+              <span class="font-poppins text-[10px] sm:text-xs uppercase tracking-wider text-ivoryCream/85">Hours</span>
+            </div>
+            <div class="bg-deepBurgundy/75 border border-warmGold/55 rounded-xl py-2.5 px-1 shadow-md">
+              <span id="cd-mins" class="block font-cinzel text-xl sm:text-2xl font-bold text-warmGold">--</span>
+              <span class="font-poppins text-[10px] sm:text-xs uppercase tracking-wider text-ivoryCream/85">Mins</span>
+            </div>
+            <div class="bg-deepBurgundy/75 border border-warmGold/55 rounded-xl py-2.5 px-1 shadow-md">
+              <span id="cd-secs" class="block font-cinzel text-xl sm:text-2xl font-bold text-warmGold">--</span>
+              <span class="font-poppins text-[10px] sm:text-xs uppercase tracking-wider text-ivoryCream/85">Secs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ornamental Divider -->
+      <div class="my-6 flex items-center justify-center gap-3">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-warmGold/80 to-warmGold"></span>
+        <span class="text-warmGold text-sm">✦ ❖ ✦</span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-warmGold/80 to-warmGold"></span>
+      </div>
+
+      <!-- MULTI-EVENT WEDDING ITINERARY -->
+      <section id="section-events" class="my-6 space-y-4 text-left">
+        <div class="text-center">
+          <p class="font-poppins text-[11px] uppercase tracking-[0.26em] text-warmGold/90 font-semibold">
+            Auspicious Celebrations
+          </p>
+          <h3 class="font-cinzel text-lg sm:text-xl font-bold text-warmGold mt-1">
+            Wedding Functions &amp; Events
+          </h3>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 font-poppins">
+          <div class="p-4 rounded-2xl bg-deepBurgundy/70 border border-warmGold/45 text-center shadow-md">
+            <span class="text-2xl block mb-1.5">🌼</span>
+            <h4 class="font-cinzel text-sm font-bold text-warmGold">Haldi &amp; Mehendi</h4>
+            <p class="text-xs text-ivoryCream/90 font-medium mt-1">Wed, 27 Jan 2027</p>
+            <p class="text-[11px] text-ivoryCream/75 mt-1">Morning &amp; Afternoon Celebrations at Residence</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-deepBurgundy/70 border border-warmGold/45 text-center shadow-md">
+            <span class="text-2xl block mb-1.5">🎶</span>
+            <h4 class="font-cinzel text-sm font-bold text-warmGold">Ladies Sangeet</h4>
+            <p class="text-xs text-ivoryCream/90 font-medium mt-1">Wed, 27 Jan 2027</p>
+            <p class="text-[11px] text-ivoryCream/75 mt-1">Evening Music, Dance &amp; Pre-Wedding Feast</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-gradient-to-b from-royalMaroon/90 to-deepBurgundy/90 border-2 border-warmGold text-center shadow-lg">
+            <span class="text-2xl block mb-1.5">🪔</span>
+            <h4 class="font-cinzel text-sm font-bold text-warmGold">Shubh Vivah</h4>
+            <p class="text-xs text-ivoryCream font-semibold mt-1">Thu, 28 Jan 2027</p>
+            <p class="text-[11px] text-warmGold/90 mt-1">Baraat, Pheras &amp; Grand Wedding Reception</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ornamental Divider -->
+      <div class="my-6 flex items-center justify-center gap-3">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-warmGold/80 to-warmGold"></span>
+        <span class="text-warmGold text-sm">❖</span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-warmGold/80 to-warmGold"></span>
+      </div>
+
+      <!-- VENUE & EMBEDDED GOOGLE MAP -->
+      <section id="section-venue" class="my-5 space-y-2.5 px-1">
+        <div class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-warmGold/15 text-warmGold border border-warmGold/50 mb-1">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.686-6-10a6 6 0 1112 0c0 4.314-6 10-6 10z" />
+            <circle cx="12" cy="11" r="2.5" />
+          </svg>
+        </div>
+
+        <h3 class="font-cinzel text-sm sm:text-base font-bold uppercase tracking-[0.22em] text-warmGold">
+          Wedding Venue
+        </h3>
+
+        <p class="text-lg sm:text-xl font-bold text-ivoryCream max-w-md mx-auto leading-snug">
+          Vill. Takoli, P.O. Sohari, Teh. Bangana,<br /> Distt. Una (Himachal Pradesh)
+        </p>
+
+        <p class="font-poppins text-xs sm:text-sm font-medium text-warmGold max-w-md mx-auto">
+          Landmark: Near Shivji Temple • Plus Code: M6GX+C3W, Takoli, Himachal Pradesh 177039
+        </p>
+
+        <div class="mt-4 max-w-lg mx-auto rounded-2xl overflow-hidden border-2 border-warmGold/75 shadow-xl bg-deepBurgundy">
+          <iframe
+            title="Wedding Venue Map - M6GX+C3W, Takoli, Himachal Pradesh 177039"
+            src="https://maps.google.com/maps?q=M6GX%2BC3W%2C+Takoli%2C+Himachal+Pradesh+177039&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-56 sm:h-64 border-0 block"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <!-- ACTION BUTTONS: GOOGLE MAPS & SAVE THE DATE -->
+      <section class="mt-7 pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-lg mx-auto font-poppins">
+        <a
+          href="https://maps.app.goo.gl/j6zC4DQTYe2EZ9zh7"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-gradient-to-r from-warmGold to-[#e5aa42] hover:brightness-105 text-deepBurgundy font-bold text-sm shadow-lg transition-all duration-200 active:scale-95"
+        >
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+          <span>Open in Google Maps</span>
+        </a>
+
+        <a
+          href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Wedding+Celebration:+Lalit+%26+Anjali&dates=20270128/20270129&details=Smt.+Santosh+Kumari+%26+Sh.+Rakesh+Kumar+invite+you+to+the+wedding+of+Lalit+%26+Anjali.+Google+Maps+Link:+https://maps.app.goo.gl/j6zC4DQTYe2EZ9zh7&location=Vill.+Takoli,+P.O.+Sohari,+Teh.+Bangana,+Distt.+Una,+Himachal+Pradesh+177039"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-deepBurgundy/85 hover:bg-royalMaroon text-warmGold font-semibold text-sm border border-warmGold/70 shadow-md transition-all duration-200 active:scale-95"
+        >
+          <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+            <line x1="16" y1="2" x2="16" y2="6" />
+            <line x1="8" y1="2" x2="8" y2="6" />
+            <line x1="3" y1="10" x2="21" y2="10" />
+          </svg>
+          <span>Save The Date</span>
+        </a>
+      </section>
+
+      <!-- ACTION BUTTONS: SHARE ON WHATSAPP & COPY INVITE -->
+      <section class="mt-3 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-lg mx-auto font-poppins">
+        <button
+          type="button"
+          id="whatsapp-btn"
+          class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-[#229954] hover:bg-[#1E8449] text-white font-semibold text-sm shadow-lg transition-all duration-200 active:scale-95 cursor-pointer"
+        >
+          <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.475 1.331 4.988L2 22l5.188-1.359a9.927 9.927 0 004.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969 0-2.663-1.037-5.166-2.92-7.049A9.903 9.903 0 0012.031 2zm5.818 14.253c-.246.693-1.433 1.325-1.984 1.408-.506.076-1.147.108-1.852-.116-.428-.136-.977-.318-1.68-.622-2.957-1.277-4.888-4.256-5.036-4.453-.147-.197-1.202-1.599-1.202-3.051 0-1.452.761-2.166 1.031-2.461.27-.295.59-.369.787-.369.196 0 .393.002.565.01.181.009.424-.069.663.506.246.591.836 2.042.91 2.19.073.148.122.32.024.517-.098.197-.147.32-.295.492-.148.172-.31.384-.443.516-.148.147-.302.307-.13.602.172.295.764 1.261 1.641 2.043 1.128 1.006 2.079 1.318 2.374 1.466.295.147.467.123.639-.074.172-.197.738-.861.935-1.156.197-.295.393-.246.663-.148.27.099 1.721.812 2.016.96.295.147.492.221.565.344.074.123.074.713-.172 1.406z" />
+          </svg>
+          <span>Share on WhatsApp</span>
+        </button>
+
+        <button
+          type="button"
+          id="copy-btn"
+          class="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-ivoryCream/10 hover:bg-ivoryCream/20 text-ivoryCream font-semibold text-sm border border-warmGold/55 shadow-sm transition-all duration-200 active:scale-95 cursor-pointer"
+        >
+          <svg class="w-5 h-5 text-warmGold shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" />
+          </svg>
+          <span>Copy Invite</span>
+        </button>
+      </section>
+
+      <!-- FOOTER -->
+      <footer class="mt-8 pt-5 border-t border-warmGold/30 text-center">
+        <p class="text-sm sm:text-base italic text-ivoryCream/85">
+          With warm regards &amp; best compliments from family &amp; relatives
+        </p>
+        <p class="mt-1 font-cinzel text-xs tracking-[0.22em] text-warmGold font-bold">
+          || शुभ विवाह ||
+        </p>
+      </footer>
+
+    </div>
+  </main>
+
+  <!-- STICKY BOTTOM APP NAVIGATION BAR -->
+  <nav
+    aria-label="Wedding App Navigation"
+    class="fixed bottom-3 left-1/2 -translate-x-1/2 z-40 flex items-center gap-1.5 sm:gap-2.5 bg-deepBurgundy/95 border border-warmGold/70 px-3 py-1.5 rounded-full shadow-[0_12px_36px_rgba(0,0,0,0.85)] backdrop-blur-md font-poppins text-xs"
+  >
+    <a href="#section-home" class="px-3 py-1.5 rounded-full text-warmGold hover:bg-royalMaroon font-semibold transition-colors">
+      💍 Couple
+    </a>
+    <a href="#section-events" class="px-3 py-1.5 rounded-full text-ivoryCream/90 hover:text-warmGold hover:bg-royalMaroon font-medium transition-colors">
+      🪔 Events
+    </a>
+    <a href="#section-venue" class="px-3 py-1.5 rounded-full text-ivoryCream/90 hover:text-warmGold hover:bg-royalMaroon font-medium transition-colors">
+      📍 Venue
+    </a>
+  </nav>
+
+  <script>
+    (function () {
+      // 1. Royal Envelope Opening Interaction
+      const envelopeOverlay = document.getElementById('envelope-overlay');
+      const openInviteBtn = document.getElementById('open-invite-btn');
+
+      function openInvitation() {
+        if (envelopeOverlay && !envelopeOverlay.classList.contains('opened')) {
+          envelopeOverlay.classList.add('opened');
+        }
+      }
+
+      if (openInviteBtn) {
+        openInviteBtn.addEventListener('click', openInvitation);
+      }
+
+      // 2. Toast Notification Helper
+      const toastBanner = document.getElementById('toast-banner');
+      const toastText = document.getElementById('toast-text');
+      let toastTimeout = null;
+
+      function showToast(message) {
+        if (!toastBanner || !toastText) return;
+        toastText.textContent = message;
+        toastBanner.classList.remove('hidden');
+        toastBanner.classList.add('flex');
+        if (toastTimeout) clearTimeout(toastTimeout);
+        toastTimeout = setTimeout(() => {
+          toastBanner.classList.add('hidden');
+          toastBanner.classList.remove('flex');
+        }, 3000);
+      }
+
+      // 3. Live Countdown to Thursday, 28 January 2027 (IST)
+      const weddingTarget = new Date('2027-01-28T10:00:00+05:30').getTime();
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMins = document.getElementById('cd-mins');
+      const cdSecs = document.getElementById('cd-secs');
+
+      function updateCountdown() {
+        const diff = Math.max(0, weddingTarget - Date.now());
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        const mins = Math.floor((diff / (1000 * 60)) % 60);
+        const secs = Math.floor((diff / 1000) % 60);
+
+        if (cdDays) cdDays.textContent = String(days).padStart(2, '0');
+        if (cdHours) cdHours.textContent = String(hours).padStart(2, '0');
+        if (cdMins) cdMins.textContent = String(mins).padStart(2, '0');
+        if (cdSecs) cdSecs.textContent = String(secs).padStart(2, '0');
+      }
+
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 4. Floating Rose Petals & Golden Fireflies Canvas Animation
+      const canvas = document.getElementById('garden-canvas');
+      if (canvas && typeof canvas.getContext === 'function') {
+        const ctx = canvas.getContext('2d');
+        let width = (canvas.width = window.innerWidth);
+        let height = (canvas.height = window.innerHeight);
+
+        window.addEventListener('resize', () => {
+          width = canvas.width = window.innerWidth;
+          height = canvas.height = window.innerHeight;
+        });
+
+        const petalColors = ['#FFD1DC', '#FFB7C5', '#FBBF24', '#F59E0B', '#FFE4E1'];
+        const particles = Array.from({ length: 34 }, (_, idx) => {
+          const isSparkle = idx % 3 === 0;
+          return {
+            isSparkle,
+            x: Math.random() * width,
+            y: Math.random() * height,
+            size: isSparkle ? 1.8 + Math.random() * 2.2 : 5 + Math.random() * 6,
+            speedY: isSparkle ? 0.25 + Math.random() * 0.45 : 0.65 + Math.random() * 0.9,
+            speedX: (Math.random() - 0.5) * 0.6,
+            angle: Math.random() * Math.PI * 2,
+            spin: (Math.random() - 0.5) * 0.03,
+            color: petalColors[idx % petalColors.length],
+            alpha: 0.45 + Math.random() * 0.45,
+          };
+        });
+
+        function animateGarden() {
+          ctx.clearRect(0, 0, width, height);
+
+          for (let i = 0; i < particles.length; i++) {
+            const p = particles[i];
+            p.y += p.speedY;
+            p.x += p.speedX + Math.sin(p.angle) * 0.35;
+            p.angle += p.spin;
+
+            if (p.y > height + 20) {
+              p.y = -15;
+              p.x = Math.random() * width;
+            }
+            if (p.x > width + 20) p.x = -15;
+            if (p.x < -20) p.x = width + 15;
+
+            ctx.save();
+            ctx.globalAlpha = p.alpha;
+            if (p.isSparkle) {
+              ctx.fillStyle = '#FFF3C4';
+              ctx.beginPath();
+              ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+              ctx.fill();
+            } else {
+              ctx.translate(p.x, p.y);
+              ctx.rotate(p.angle);
+              ctx.fillStyle = p.color;
+              ctx.beginPath();
+              ctx.ellipse(0, 0, p.size, p.size * 0.58, 0, 0, Math.PI * 2);
+              ctx.fill();
+            }
+            ctx.restore();
+          }
+
+          requestAnimationFrame(animateGarden);
+        }
+
+        animateGarden();
+      }
+
+      // 5. WhatsApp Invite Share & Clipboard Copy (Automatically detects live hosted URL)
+      const whatsappBtn = document.getElementById('whatsapp-btn');
+      const copyBtn = document.getElementById('copy-btn');
+      const GOOGLE_MAPS_URL = 'https://maps.app.goo.gl/j6zC4DQTYe2EZ9zh7';
+
+      function getLiveCardUrl() {
+        const cleanUrl = window.location.href.split('#')[0];
+        const isPublic =
+          /^https?:\/\//i.test(cleanUrl) &&
+          !cleanUrl.includes('googleusercontent.com') &&
+          !cleanUrl.includes('localhost') &&
+          !cleanUrl.includes('127.0.0.1');
+        return isPublic ? cleanUrl : '';
+      }
+
+      function buildInviteMessage() {
+        const liveUrl = getLiveCardUrl();
+        const lines = [
+          '*|| Shree Ganeshay Namah ||*',
+          '',
+          'Smt. Santosh Kumari & Sh. Rakesh Kumar invite you and your family to celebrate the wedding of',
+          '',
+          '💍 *Lalit ❤️ Anjali*',
+          '📅 *28 January 2027*',
+          '',
+          'Your presence and blessings will make our celebration special.'
+        ];
+
+        if (liveUrl) {
+          lines.push('', '💌 *Wedding Invitation & Programme:*', liveUrl);
+        }
+
+        lines.push(
+          '',
+          '📍 *Venue:* Vill. Takoli, Near Shivji Temple, Bangana, Una (H.P.)',
+          '🗺️ *Google Maps:*',
+          GOOGLE_MAPS_URL,
+          '',
+          'With warm regards,',
+          'Santosh Kumari & Rakesh Kumar 🙏'
+        );
+
+        return lines.join('\n');
+      }
+
+      function copyTextFallback(text) {
+        const textarea = document.createElement('textarea');
+        textarea.value = text;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        try {
+          document.execCommand('copy');
+        } catch (err) {}
+        document.body.removeChild(textarea);
+      }
+
+      if (whatsappBtn) {
+        whatsappBtn.addEventListener('click', () => {
+          const message = buildInviteMessage();
+          copyTextFallback(message);
+          const waUrl = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(message);
+          window.open(waUrl, '_blank', 'noopener,noreferrer');
+          showToast('Opening WhatsApp with your invitation!');
+        });
+      }
+
+      if (copyBtn) {
+        copyBtn.addEventListener('click', () => {
+          const message = buildInviteMessage();
+          copyTextFallback(message);
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(message).catch(() => {});
+          }
+          showToast('Full WhatsApp invitation copied!');
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
